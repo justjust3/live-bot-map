@@ -14,14 +14,14 @@
     root.setAttribute("viewBox", `0 0 ${W} ${H}`);
     root.replaceChildren(); nodes = [];
     const clusters = feed.clusters.filter(c => c.count > 0);
-    const cx = W / 2, cy = H / 2, R = Math.min(W, H) * 0.33;
+    const cx = W / 2, cy = H / 2, R = Math.min(W, H) * 0.38;
     const layer = svg("g");
     root.appendChild(layer);
     clusters.forEach((c, i) => {
       const a = (i / clusters.length) * Math.PI * 2 - Math.PI / 2;
       const hx = cx + Math.cos(a) * R * (W > H ? 1.25 : 1), hy = cy + Math.sin(a) * R;
       const members = feed.bots.filter(b => b.cluster === c.id);
-      const orbit = Math.max(55, Math.min(115, 22 + members.length * 10));
+      const orbit = Math.max(55, Math.min(85, 22 + members.length * 8));
       layer.appendChild(svg("line", { x1: cx, y1: cy, x2: hx, y2: hy, stroke: c.color, "stroke-opacity": .18 }));
       layer.appendChild(svg("circle", { cx: hx, cy: hy, r: orbit, fill: "none", stroke: c.color, "stroke-opacity": .25, "stroke-dasharray": "3 5" }));
       const hub = svg("g");
