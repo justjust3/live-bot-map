@@ -1,0 +1,5 @@
+.env
+*.env
+feed-staging/
+__pycache__/
+*.pyc

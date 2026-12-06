@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src https://raw.githubusercontent.com; base-uri 'none'; form-action 'none'">
+<title>Bot 地圖</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header>
+  <h1 id="title">Bot 地圖</h1>
+  <nav>
+    <a href="index.html" class="">地圖</a>
+    <a href="list.html" class="on">清單</a>
+    <a href="constellation.html" class="">星座</a>
+  </nav>
+  <input class="search" id="q" type="search" placeholder="搜尋 bot…" autocomplete="off">
+  <div class="stats" id="stats"></div>
+</header>
+<div id="banner"></div>
+<main class="wrap" id="list"></main>
+<footer><span class="tag">動態</span><div class="tickwrap"><div id="ticker"></div></div></footer>
+<script src="config.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/list.js"></script>
+</body>
+</html>

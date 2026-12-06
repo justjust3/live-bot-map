@@ -1,0 +1,19 @@
+{
+  "clusters": [
+    {"id": "finance", "label": "投資理財", "color": "#f5b041",
+     "prefixes": ["12e9f1ed","103d8ce4","25d5dc0d","ad9fd79f","93932f56","a8c02cf6"]},
+    {"id": "news", "label": "新聞資訊", "color": "#5dade2",
+     "prefixes": ["950d53e9","a898af5e","00716240","52ff53ff","ade16e73","78cbcfd3"]},
+    {"id": "media", "label": "影音照片", "color": "#ec7063",
+     "prefixes": ["428d4164","03d5600a","910ed858","02edb74e","85f722f6","01037795","ae7db952","ef2716fa","d1f60edc"]},
+    {"id": "health", "label": "健康生活", "color": "#58d68d",
+     "prefixes": ["644a11ca","f64b2a8c","082469e0","d9e3bea9"]},
+    {"id": "fun", "label": "玩樂旅遊購物", "color": "#af7ac5",
+     "prefixes": ["73f1a783","91d89ea8","bf9c6f8c","693b5447","2fe4eb14","af77c385","d7fc4c82"]},
+    {"id": "work", "label": "工作學習", "color": "#48c9b0",
+     "prefixes": ["9d09ed72","a302ff22","44b6a409","4b402646","ab0e4e8b","79562f9a"]},
+    {"id": "assist", "label": "助理與造 bot", "color": "#f8c4d8",
+     "prefixes": ["fd22e810","fe136ea6","f798ed5d","b187fbb0","3eb4f5fa","374ad4f6","ce1435ca","cf2ce13f","a5d26e9a"]},
+    {"id": "other", "label": "其他", "color": "#aab7b8", "prefixes": []}
+  ]
+}
